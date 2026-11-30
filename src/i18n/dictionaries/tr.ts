@@ -260,7 +260,7 @@ export const tr: Dictionary = {
 	compare: {
 		metaTitle: "Cobanov Instagram Unfollowers Alternatifi | Unfolks",
 		metaDescription:
-			"Cobanov konsol scriptine ücretsiz bir Chrome alternatifi. Şifre yok, yapıştırılacak kod yok. Geri takip etmeyenleri gör ve güvenli tempoda takipten çık.",
+			"Cobanov Instagram Unfollowers konsola yapıştırılır. Unfolks ücretsiz bir yan panel; Chrome, Edge ve Brave. Şifre yok, listeler bilgisayarında kalır.",
 		eyebrow: "Karşılaştırma",
 		title: "Unfolks ve Cobanov Instagram Unfollowers",
 		intro:

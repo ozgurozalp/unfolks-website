@@ -266,7 +266,7 @@ export const en = {
 	compare: {
 		metaTitle: "Cobanov Instagram Unfollowers Alternative | Unfolks",
 		metaDescription:
-			"Free Chrome alternative to the Cobanov Instagram Unfollowers script. No password and no console code. See who doesn't follow you back, then unfollow slowly.",
+			"Cobanov Instagram Unfollowers is a console script you paste in. Unfolks is free for Chrome, Edge and Brave. No password. Lists stay on your computer.",
 		eyebrow: "Comparison",
 		title: "Unfolks vs Cobanov Instagram Unfollowers",
 		intro:
