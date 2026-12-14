@@ -247,9 +247,9 @@ export const en = {
 		play: "Play now",
 	},
 	blog: {
-		metaTitle: "Instagram Unfollowers Guides, Free in 2026 | Unfolks",
+		metaTitle: "Instagram Follower Cleanup Guides (Free) — Unfolks",
 		metaDescription:
-			"Free 2026 guides on who doesn't follow you back, how to mass unfollow at a safe pace, and what an Instagram limit looks like. No password. Works in Chrome.",
+			"Instagram follower cleanup guides: who doesn't follow you back, how to mass unfollow safely, and unfollow limits. Free for Chrome, Edge and Brave. No password.",
 		eyebrow: "Blog",
 		heading: "Instagram, minus the guesswork",
 		intro:
